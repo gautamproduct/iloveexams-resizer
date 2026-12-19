@@ -128,7 +128,7 @@ const FOOTER = `<footer class="ilx-foot"><div class="ilx-foot-in">
       <a href="/" class="ilx-logo" aria-label="ILoveExams home">I${HEART}Exams<small>.in</small></a>
       <p>Free photo, signature, PDF and exam tools for Indian competitive exams. Everything runs in your browser — your files never leave your device.</p>
       <div class="trust"><span>✓ 100% free</span><span>✓ No upload</span><span>✓ No sign-up</span></div>
-      <p class="sister"><b>Our sister site for students:</b> <a href="https://padhlebeta.live/" target="_blank" rel="noopener">Padhle Beta – print black-background coaching notes in white</a>. It turns dark PDF notes into white, A4-ready pages that use up to 60% less ink, and has 12 more free PDF tools. No sign-up, no upload.</p>
+      <p class="sister"><b>Our sister site for students:</b> <a href="https://padhlebeta.live/tools/dark-to-light/" target="_blank" rel="noopener">Padhle Beta – print black-background coaching notes in white</a>. It turns dark PDF notes into white, A4-ready pages that use up to 60% less ink, and has 12 more free PDF tools. No sign-up, no upload.</p>
     </div>
     <div><h4>Exam resizer</h4><ul>
       <li><a href="/resizer/">All 90+ exams</a></li><li><a href="/resizer/photo-signature-size-chart/">Size chart</a></li>
