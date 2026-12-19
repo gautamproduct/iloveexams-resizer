@@ -407,6 +407,13 @@ for (const s of sizeList) {
                  : `Forms usually write width first: ${w} px wide and ${h} px tall${w < h ? ' (portrait)' : ' (landscape)'}. If a form says "${h}px ${w}px" or "${h}×${w}" for a ${noun.toLowerCase()}, it is the same ${w}×${h} size — this tool makes exactly that.` },
     ...(phys ? [{ q: `Is ${w}×${h} pixels the same as ${phys}?`, a: `Yes. ${w}×${h} px prints at ${phys}${PHYS_DPI[`${w}x${h}`] ? ` at ${PHYS_DPI[`${w}x${h}`]} DPI` : ''}. When a form asks for ${phys}, upload ${w}×${h} px.` }] : []),
     { q: `Can I make a ${w}×${h} ${noun.toLowerCase()} under 20 KB${max !== 50 ? ' or 50 KB' : ''}?`, a: `Yes. The tool is preset to ${kbLabel}; change the KB box to any limit (for example 20 KB or 50 KB) before tapping Process. If a form says “less than ${w} pixel width and height”, ${w}×${h} px is safe only if the limit is “up to”; otherwise pick a slightly smaller size with <a href="/jpg-resize/">JPG resize</a>.` },
+    ...(w === 140 && h === 60 ? [
+      { q: 'How do I resize a signature to 140×60 pixels in 40 KB?', a: 'Upload it above and set the KB box to 10–40, then tap Process. A 140×60 signature is usually far below 40 KB, so it is accepted wherever the limit is “up to 40 KB”.' },
+      { q: 'Is 60px 140px signature the same as 140×60?', a: 'Yes. “60px 140px” lists height first. The signature is 140 px wide and 60 px tall in both cases.' },
+    ] : []),
+    ...(w === 150 && h === 200 ? [
+      { q: 'What does Dimensions: 150px (width) x 200px (height) mean?', a: 'The photo must be exactly 150 pixels wide and 200 pixels tall. Upload it in the tool on this page to get that size within the KB limit.' },
+    ] : []),
     ...(w === 250 && h === 250 ? [
       { q: 'What is 250 pixel width and height 50 KB?', a: 'It means the photo must be a square 250 px wide and 250 px tall, saved as a JPG no bigger than 50 KB. The tool on this page makes exactly that in one step.' },
       { q: 'What if the form says less than 250 pixel width and height?', a: 'Use 240×240 px (square) or 200×230 px (portrait) — both are under the limit and are accepted where exactly 250×250 is rejected.' },
@@ -443,6 +450,40 @@ for (const s of sizeList) {
       <li><strong>Android:</strong> open the photo in Gallery or Google Photos → ⋮ or swipe up → Details shows the resolution (for example 250×250) and size in KB.</li>
       <li><strong>iPhone:</strong> open it in Photos and tap ⓘ — it shows the pixels (250 × 250) and file size.</li>
       <li><strong>Windows:</strong> right-click → Properties → Details → Dimensions.</li>
+    </ul>
+  </section>` : ''}
+  ${w === 140 && h === 60 ? `<section class="card"><h2>140×60 signature in 40 KB, 20 KB or 10 KB</h2>
+    <p style="font-size:14px;margin:0 0 10px">Many forms write the limit as “140×60 pixels, up to 40 KB”, while bank exams (SBI, IBPS, RBI) ask for <strong>10–20 KB</strong>. A 140×60 signature is a tiny image, so it fits all of these easily:</p>
+    <div class="tbl-wrap"><table class="grid" style="min-width:0"><thead><tr><th>Form says</th><th>Set the KB box to</th></tr></thead><tbody>
+      <tr><td>Bank exams: 10–20 KB</td><td class="m">10–20 KB (the default here)</td></tr>
+      <tr><td>Maximum 40 KB</td><td class="m">10–40 KB — any file under 40 KB is accepted</td></tr>
+      <tr><td>Maximum 20 KB</td><td class="m">10–20 KB</td></tr>
+      <tr><td>Minimum 10 KB rejected as too small</td><td class="m">Raise the minimum to 12–15 KB</td></tr>
+    </tbody></table></div>
+    <p style="font-size:14px;margin:10px 0 0"><strong>“60px 140px”</strong> on a form is the same size written height-first: 140 px wide, 60 px tall. The tool makes it the right way round automatically.</p>
+  </section>
+  <section class="card"><h2>Getting a 140×60 signature accepted</h2>
+    <ul style="margin:0;padding-left:20px;font-size:14px;line-height:1.7">
+      <li>Sign with a <strong>black or dark-blue pen</strong> on plain white paper; pencil and gel pens look faint once shrunk to 60 px tall.</li>
+      <li>Sign a little larger than usual and <strong>crop tight</strong> around it, leaving only a small white margin — at 140×60 px, extra paper makes the signature unreadable.</li>
+      <li>Take the photo in daylight with no shadow of your phone on the paper.</li>
+      <li>Bank forms reject signatures in <strong>capital letters</strong>; sign the way you will sign at the exam centre.</li>
+    </ul>
+  </section>` : ''}
+  ${w === 150 && h === 200 ? `<section class="card"><h2>“Dimensions: 150px (width) x 200px (height)” — what it means</h2>
+    <p style="font-size:14px;margin:0 0 10px">If your form shows this line, the photo must be <strong>150 px wide and 200 px tall</strong> (portrait, 3:4). Forms also write it as 150*200, 150×200, 150+200 or 150/200 — all the same size.</p>
+    <div class="tbl-wrap"><table class="grid" style="min-width:0"><thead><tr><th>You see</th><th>Means</th><th>Use</th></tr></thead><tbody>
+      <tr><td>150×200, 150*200, 150px width 200px height</td><td>Portrait photo</td><td class="m">This page</td></tr>
+      <tr><td>200×150 for a <em>photo</em></td><td>Usually the same portrait photo, written height-first</td><td class="m">This page</td></tr>
+      <tr><td>150×100 or 100×150 for a <em>signature</em></td><td>Landscape signature</td><td class="m"><a href="/resizer/size/150x100-pixels/">150×100 px</a></td></tr>
+      <tr><td>150 200 pixels, 30 KB</td><td>150×200 photo under 30 KB</td><td class="m">This page (20–30 KB preset)</td></tr>
+    </tbody></table></div>
+  </section>
+  <section class="card"><h2>Getting a 150×200 photo accepted</h2>
+    <ul style="margin:0;padding-left:20px;font-size:14px;line-height:1.7">
+      <li>Use a recent photo with a <strong>plain white or light background</strong>; face and both ears visible, no cap or dark glasses.</li>
+      <li>Your face should fill about <strong>60–70%</strong> of the frame — at 150×200 px a far-away face becomes a blur.</li>
+      <li>Check the KB limit on your form: Kerala PSC wants 20–30 KB, UKPSC 30–50 KB. Change the KB box in the tool if yours differs.</li>
     </ul>
   </section>` : ''}
   ${users.length ? `<section class="card"><h2>Exams that require ${w}×${h} px</h2>
