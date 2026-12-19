@@ -256,6 +256,9 @@ ${S.footer([{ href: `/resizer/${cat.hub}/`, t: cat.title }])}`;
     { q: 'Is postal size photo the same as postcard size?', a: 'Yes. “Postal size” and “postcard size” both mean the 4×6 inch photo. It is different from the small passport size photo (3.5×4.5 cm).' },
     { q: 'Which exams ask for a postcard size photo?', a: 'NEET-UG asks for a 4×6 inch postcard photo in addition to the passport-size photo. <a href="/resizer/neet-ug-postcard-photo-resize/">NEET postcard photo resizer</a>. Some recruitment forms and ID applications also ask for it — check your notification for the KB limit.' },
     { q: 'How do I make a postcard size photo under 200 KB?', a: 'Upload your photo in the tool on this page. It crops to the 4×6 (2:3) shape and saves a 600×900 px JPG within 10–200 KB. Change the KB box if your form has a different limit.' },
+    { q: 'What is postcard size photo in cm?', a: 'About <strong>10.2 × 15.2 cm</strong> (exactly 10.16 × 15.24 cm), usually rounded to 10×15 cm. In mm it is 102 × 152 mm.' },
+    { q: 'What is postcard size photo in inches?', a: '<strong>4 × 6 inches</strong> — 4 inches wide and 6 inches tall for a portrait photo.' },
+    { q: 'How many passport size photos fit on one postcard size sheet?', a: 'Six. A 4×6 inch (10.2×15.2 cm) sheet holds 2 columns × 3 rows of 3.5×4.5 cm passport photos, with a little margin for cutting.' },
     { q: 'What is the passport size photo in pixels?', a: '3.5×4.5 cm — 413×531 px at 300 DPI, or 276×354 px at 200 DPI. <a href="/resizer/size/413x531-pixels/">Resize to 413×531 px</a> · <a href="/passport-size-photo-resize/">Passport size photo</a>.' },
   ];
   const html = `${S.head({ title, desc, canonical, schema: [S.webPageSchema({ url: canonical, name: title, desc, crumbs }), S.appSchema({ url: canonical, name: 'Postcard Size Photo Resizer', desc }), S.faqSchema(faqs)] })}
@@ -274,6 +277,35 @@ ${S.footer([{ href: `/resizer/${cat.hub}/`, t: cat.title }])}`;
       <tr><td>Passport size</td><td class="m">3.5×4.5 cm</td><td class="m"><a href="/resizer/size/413x531-pixels/">413×531</a> @300 DPI · 276×354 @200 DPI</td></tr>
       <tr><td>Stamp size</td><td class="m">2×2.5 cm</td><td class="m">236×295 @300 DPI</td></tr>
     </tbody></table></div>
+  </section>
+  <section class="card"><h2>Postcard size compared, to scale</h2>
+    <svg viewBox="0 0 340 200" role="img" aria-label="To-scale comparison: postcard 4×6 inch, passport 3.5×4.5 cm and stamp 2×2.5 cm" style="width:100%;max-width:520px;display:block;margin:6px auto 0">
+      <g font-family="system-ui,sans-serif" font-size="9" fill="#334155" text-anchor="middle">
+      <rect x="10" y="10" width="101.6" height="152.4" rx="3" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/><text x="60.8" y="88">Postcard</text><text x="60.8" y="100">4×6 in · 10.2×15.2 cm</text><text x="60.8" y="178">600×900 px @150 DPI</text>
+      <rect x="128" y="117.4" width="35" height="45" rx="2" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/><text x="142" y="178">Passport</text><text x="142" y="190">3.5×4.5 cm</text>
+      <rect x="190" y="137.4" width="20" height="25" rx="2" fill="#fff7ed" stroke="#f97316" stroke-width="1.5"/><text x="200" y="178">Stamp</text><text x="200" y="190">2×2.5 cm</text>
+      <rect x="228" y="10" width="101.6" height="152.4" rx="3" fill="none" stroke="#6366f1" stroke-dasharray="3 2"/><g stroke="#10b981" stroke-width=".8" fill="#ecfdf5"><rect x="240" y="15" width="35" height="45"/><rect x="240" y="64" width="35" height="45"/><rect x="240" y="113" width="35" height="45"/><rect x="282" y="15" width="35" height="45"/><rect x="282" y="64" width="35" height="45"/><rect x="282" y="113" width="35" height="45"/></g><text x="278.8" y="178">6 passport photos</text><text x="278.8" y="190">on one postcard sheet</text></g></svg>
+    <p style="font-size:14px;margin:10px 0 0">All three boxes are drawn at the same scale (1 mm = 1 unit). A postcard photo is about <strong>3× taller</strong> than a passport photo, which is why forms ask for it separately.</p>
+  </section>
+  <section class="card"><h2>Postcard size in cm, mm, inches and pixels</h2>
+    <div class="tbl-wrap"><table class="grid" style="min-width:0"><thead><tr><th>Unit</th><th>Width × height</th></tr></thead><tbody>
+      <tr><td>Inches</td><td class="m">4 × 6 in</td></tr>
+      <tr><td>Centimetres</td><td class="m">10.16 × 15.24 cm (≈ 10×15 cm)</td></tr>
+      <tr><td>Millimetres</td><td class="m">102 × 152 mm</td></tr>
+      <tr><td>Pixels @96 DPI (screen)</td><td class="m">384 × 576 px</td></tr>
+      <tr><td>Pixels @150 DPI (online forms)</td><td class="m">600 × 900 px</td></tr>
+      <tr><td>Pixels @200 DPI</td><td class="m">800 × 1200 px</td></tr>
+      <tr><td>Pixels @300 DPI (photo print)</td><td class="m">1200 × 1800 px</td></tr>
+    </tbody></table></div>
+    <p style="font-size:14px;margin:10px 0 0"><strong>Upload online?</strong> Use 600×900 px — small enough for a 200 KB limit. <strong>Printing at a studio?</strong> Ask for a 4×6 print of the 1200×1800 px file.</p>
+  </section>
+  <section class="card"><h2>Printing postcard and passport photos at home or a studio</h2>
+    <ol style="margin:0;padding-left:20px;font-size:14px;line-height:1.7">
+      <li>Make the postcard photo here, then the <a href="/passport-size-photo-resize/">passport size photo</a> from the same picture, so both match.</li>
+      <li>Ask the shop for a <strong>4×6 inch (postcard) print</strong>. One 4×6 sheet also fits <strong>6 passport photos</strong> (2 × 3) — the cheapest way to get extra copies.</li>
+      <li>Choose matte paper if the photo will be pasted on an admit card or form, so the glue holds and the stamp/sign shows.</li>
+      <li>Keep 2–3 spare prints: NEET and some recruitment exams ask for the same photo at the centre.</li>
+    </ol>
   </section>
   <section style="margin:0 0 20px"><h2 style="font-size:19px;font-weight:800;margin:8px 0 12px">FAQs</h2>${S.faqHtml(faqs)}</section>
 </main>
@@ -375,6 +407,10 @@ for (const s of sizeList) {
                  : `Forms usually write width first: ${w} px wide and ${h} px tall${w < h ? ' (portrait)' : ' (landscape)'}. If a form says "${h}px ${w}px" or "${h}×${w}" for a ${noun.toLowerCase()}, it is the same ${w}×${h} size — this tool makes exactly that.` },
     ...(phys ? [{ q: `Is ${w}×${h} pixels the same as ${phys}?`, a: `Yes. ${w}×${h} px prints at ${phys}${PHYS_DPI[`${w}x${h}`] ? ` at ${PHYS_DPI[`${w}x${h}`]} DPI` : ''}. When a form asks for ${phys}, upload ${w}×${h} px.` }] : []),
     { q: `Can I make a ${w}×${h} ${noun.toLowerCase()} under 20 KB${max !== 50 ? ' or 50 KB' : ''}?`, a: `Yes. The tool is preset to ${kbLabel}; change the KB box to any limit (for example 20 KB or 50 KB) before tapping Process. If a form says “less than ${w} pixel width and height”, ${w}×${h} px is safe only if the limit is “up to”; otherwise pick a slightly smaller size with <a href="/jpg-resize/">JPG resize</a>.` },
+    ...(w === 250 && h === 250 ? [
+      { q: 'What is 250 pixel width and height 50 KB?', a: 'It means the photo must be a square 250 px wide and 250 px tall, saved as a JPG no bigger than 50 KB. The tool on this page makes exactly that in one step.' },
+      { q: 'What if the form says less than 250 pixel width and height?', a: 'Use 240×240 px (square) or 200×230 px (portrait) — both are under the limit and are accepted where exactly 250×250 is rejected.' },
+    ] : []),
     ...(users.length ? [{ q: `Which exams need a ${w}×${h} ${noun.toLowerCase()}?`, a: users.slice(0, 12).map(u => `${esc(seoOf(u.e).short)} ${u.doc} (${u.sp.min}–${u.sp.max} KB)`).join(', ') + (users.length > 12 ? ` and ${users.length - 12} more.` : '.') }] : []),
   ];
   const html = `${S.head({ title, desc, canonical, schema: [S.webPageSchema({ url: canonical, name: title, desc, crumbs }), S.appSchema({ url: canonical, name: `${w}×${h} px Image Resizer`, desc }), S.faqSchema(faqs)] })}
@@ -392,6 +428,23 @@ for (const s of sizeList) {
       ${[96, 200, 300].map(d => `<tr><td>${d} DPI</td><td class="m">${cm(d)}</td><td class="m">${(w / d).toFixed(2)} × ${(h / d).toFixed(2)} in</td></tr>`).join('')}
     </tbody></table></div>
   </section>
+  ${w === 250 && h === 250 ? `<section class="card"><h2>“Less than 250 pixel width and height” — which size to pick</h2>
+    <p style="font-size:14px;margin:0 0 10px">Some forms say the photo must be <em>less than</em> 250 px wide and tall. If the portal rejects exactly 250×250, pick a size just under the limit:</p>
+    <div class="tbl-wrap"><table class="grid" style="min-width:0"><thead><tr><th>Form says</th><th>Safe size</th><th>KB</th></tr></thead><tbody>
+      <tr><td>Up to / maximum 250×250 px</td><td class="m">250×250 px</td><td class="m">20–50 KB</td></tr>
+      <tr><td>Less than 250 px (square)</td><td class="m"><a href="/resizer/size/240x240-pixels/">240×240 px</a></td><td class="m">20–50 KB</td></tr>
+      <tr><td>Less than 250 px (portrait photo)</td><td class="m"><a href="/resizer/size/200x230-pixels/">200×230 px</a></td><td class="m">20–50 KB</td></tr>
+      <tr><td>Square, smaller file</td><td class="m"><a href="/resizer/size/200x200-pixels/">200×200 px</a></td><td class="m">10–30 KB</td></tr>
+    </tbody></table></div>
+    <p style="font-size:14px;margin:10px 0 0"><strong>250 pixel width and height, 50 KB:</strong> keep the KB box at 20–50 in the tool above. A 250×250 JPG is small, so it fits under 50 KB without visible loss of quality.</p>
+  </section>
+  <section class="card"><h2>How to check a photo is 250×250 before uploading</h2>
+    <ul style="margin:0;padding-left:20px;font-size:14px;line-height:1.7">
+      <li><strong>Android:</strong> open the photo in Gallery or Google Photos → ⋮ or swipe up → Details shows the resolution (for example 250×250) and size in KB.</li>
+      <li><strong>iPhone:</strong> open it in Photos and tap ⓘ — it shows the pixels (250 × 250) and file size.</li>
+      <li><strong>Windows:</strong> right-click → Properties → Details → Dimensions.</li>
+    </ul>
+  </section>` : ''}
   ${users.length ? `<section class="card"><h2>Exams that require ${w}×${h} px</h2>
     <div class="tbl-wrap"><table class="grid" style="min-width:0"><thead><tr><th>Exam</th><th>Document</th><th>File size</th></tr></thead><tbody>
       ${users.map(u => `<tr><td><a href="/resizer/${u.e.slug}-${u.doc}-resize/">${esc(seoOf(u.e).short)}</a></td><td>${u.doc === 'photo' ? 'Photo' : 'Signature'}</td><td class="m">${u.sp.min}–${u.sp.max} KB</td></tr>`).join('')}
