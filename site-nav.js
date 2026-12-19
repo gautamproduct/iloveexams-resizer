@@ -81,6 +81,7 @@ a,button{-webkit-tap-highlight-color:transparent}
 .ilx-foot a{color:rgba(255,255,255,.62);text-decoration:none}
 .ilx-foot a:hover{color:#fff}
 .ilx-foot .brand p{margin:10px 0 14px;line-height:1.6;max-width:300px}
+.ilx-foot .sister{margin:16px 0 0;font-size:12.5px}.ilx-foot .sister b{color:#fff}.ilx-foot .sister a{color:#a5b4fc;text-decoration:underline}
 .ilx-foot .trust{display:flex;flex-wrap:wrap;gap:6px}
 .ilx-foot .trust span{font-size:11.5px;font-weight:600;color:#86efac;background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.22);padding:4px 10px;border-radius:999px}
 .ilx-foot-bottom{border-top:1px solid rgba(255,255,255,.08);margin-top:30px;padding-top:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:12.5px;color:rgba(255,255,255,.42)}
@@ -127,6 +128,7 @@ const FOOTER = `<footer class="ilx-foot"><div class="ilx-foot-in">
       <a href="/" class="ilx-logo" aria-label="ILoveExams home">I${HEART}Exams<small>.in</small></a>
       <p>Free photo, signature, PDF and exam tools for Indian competitive exams. Everything runs in your browser — your files never leave your device.</p>
       <div class="trust"><span>✓ 100% free</span><span>✓ No upload</span><span>✓ No sign-up</span></div>
+      <p class="sister"><b>Our sister site for students:</b> <a href="https://padhlebeta.live/" target="_blank" rel="noopener">Padhle Beta – print black-background coaching notes in white</a>. It turns dark PDF notes into white, A4-ready pages that use up to 60% less ink, and has 12 more free PDF tools. No sign-up, no upload.</p>
     </div>
     <div><h4>Exam resizer</h4><ul>
       <li><a href="/resizer/">All 90+ exams</a></li><li><a href="/resizer/photo-signature-size-chart/">Size chart</a></li>
