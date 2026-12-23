@@ -248,7 +248,7 @@ function generatePage(exam, docType) {
     <p style="margin:14px 0 0;font-size:14px"><a href="/resizer/${cat.hub}/">All ${esc(cat.title)} photo &amp; signature sizes →</a> · <a href="/resizer/photo-signature-size-chart/">Full exam size chart ${YEAR} →</a> · <a href="/resizer/size/${spec.w}x${spec.h}-pixels/">Resize any image to ${spec.w}×${spec.h}px →</a></p>
   </section>
 
-  <p class="note">Specifications on this page are compiled from recent official ${esc(exam.name)} notifications and checked regularly. Always cross-check with the latest official notification before submitting — if the size has changed, you can edit width, height and KB directly in the tool. Spotted a change? <a href="mailto:gautamcoder@gmail.com?subject=${encodeURIComponent(`Size update: ${exam.name} ${lc}`)}">Tell us</a> and we will update this page.</p>
+  <p class="note">Specifications on this page are compiled from recent official ${esc(exam.name)} notifications and checked regularly. Always cross-check with the latest official notification before submitting — if the size has changed, you can edit width, height and KB directly in the tool. Spotted a change? <a href="mailto:teamzenrocket@gmail.com?subject=${encodeURIComponent(`Size update: ${exam.name} ${lc}`)}">Tell us</a> and we will update this page.</p>
 
   ${S.adSlot()}
 </main>

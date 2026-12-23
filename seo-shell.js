@@ -131,7 +131,7 @@ function head({ title, desc, canonical, schema = [], ogTitle, extraHead = '' }) 
   <meta name="description" content="${esc(desc)}">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <link rel="canonical" href="${canonical}">
-  <meta name="author" content="ILoveExams">
+  <meta name="author" content="Team ZenRocket">
   <meta name="theme-color" content="#0a0e1a">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ILoveExams">
