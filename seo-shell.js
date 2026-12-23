@@ -115,7 +115,7 @@ footer.foot a{color:rgba(255,255,255,.6);text-decoration:none}
 footer.foot nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin:10px 0}
 `;
 
-const ORG = { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'ILoveExams', url: `${SITE}/`, logo: `${SITE}/favicon.svg` };
+const ORG = { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'ILoveExams', url: `${SITE}/`, logo: `${SITE}/favicon.svg`, parentOrganization: { '@type': 'Organization', name: 'Team ZenRocket' } };
 
 /**
  * head({ title, desc, canonical, schema: [..], extraHead })

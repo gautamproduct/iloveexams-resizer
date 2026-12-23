@@ -503,11 +503,11 @@ ${S.footer()}`;
   const desc = 'ILoveExams builds free, private tools that help Indian exam applicants resize photos and signatures to exact official requirements. Learn how we work and keep specs accurate.';
   const crumbs = [{ name: 'Home', url: `${SITE}/` }, { name: 'About', url: canonical }];
   const html = `${S.head({ title, desc, canonical, schema: [{ '@context': 'https://schema.org', '@type': 'AboutPage', url: canonical, name: title, description: desc, dateModified: S.ISO_DATE,
-    mainEntity: { '@type': 'Organization', name: 'ILoveExams', url: `${SITE}/`, logo: `${SITE}/apple-touch-icon.png` } }, S.crumbsSchema(crumbs)] })}
+    mainEntity: { '@type': 'Organization', name: 'ILoveExams', url: `${SITE}/`, logo: `${SITE}/apple-touch-icon.png`, parentOrganization: { '@type': 'Organization', name: 'Team ZenRocket' } } }, S.crumbsSchema(crumbs)] })}
 <header class="hero"><div class="hero-in">${S.crumbsHtml(crumbs)}<h1>About ILoveExams</h1><p class="lede" style="display:block">Free tools that get your exam application uploads right the first time.</p></div></header>
 <main class="wrap"><article class="card guide">
   <h2>Why we built this</h2>
-  <p>Every year, millions of candidates across India fill online forms for SSC, banking, railway, NTA, UPSC and State PSC exams. Each exam wants the photo and signature in its own pixel size and KB range, and the rules change between notifications. Cyber cafés charge for resizing, and many online tools upload your photo to unknown servers. ILoveExams exists to make this simple, free and private. It is made and run by <strong>Team ZenRocket</strong>.</p>
+  <p>Every year, millions of candidates across India fill online forms for SSC, banking, railway, NTA, UPSC and State PSC exams. Each exam wants the photo and signature in its own pixel size and KB range, and the rules change between notifications. Cyber cafés charge for resizing, and many online tools upload your photo to unknown servers. ILoveExams exists to make this simple, free and private. It is created by <strong>Team ZenRocket</strong>, a company that makes many products.</p>
   <h2>What we offer</h2>
   <ul>
     <li><strong>Exam resizers for ${EXAMS.length}+ exams</strong> with the exact size preset — upload, crop, download.</li>
@@ -565,11 +565,11 @@ ${S.footer()}`;
   const desc = 'Contact Team ZenRocket, the makers of ILoveExams, to report an outdated exam size, suggest an exam or tool, or ask a question about our free photo and signature resizers.';
   const crumbs = [{ name: 'Home', url: `${SITE}/` }, { name: 'Contact', url: canonical }];
   const html = `${S.head({ title, desc, canonical, schema: [{ '@context': 'https://schema.org', '@type': 'ContactPage', url: canonical, name: title, description: desc,
-    mainEntity: { '@type': 'Organization', name: 'ILoveExams', url: `${SITE}/`, email: EMAIL, contactPoint: { '@type': 'ContactPoint', email: EMAIL, contactType: 'customer support', availableLanguage: ['English', 'Hindi'] } } }, S.crumbsSchema(crumbs)] })}
+    mainEntity: { '@type': 'Organization', name: 'ILoveExams', url: `${SITE}/`, email: EMAIL, parentOrganization: { '@type': 'Organization', name: 'Team ZenRocket' }, contactPoint: { '@type': 'ContactPoint', email: EMAIL, contactType: 'customer support', availableLanguage: ['English', 'Hindi'] } } }, S.crumbsSchema(crumbs)] })}
 <header class="hero"><div class="hero-in">${S.crumbsHtml(crumbs)}<h1>Contact Us</h1><p class="lede" style="display:block">We read every message and usually reply within 2–3 working days.</p></div></header>
 <main class="wrap"><article class="card guide">
   <h2>Team ZenRocket</h2>
-  <p>ILoveExams is made and run by Team ZenRocket. Email us at:</p>
+  <p>ILoveExams is one of the products created by Team ZenRocket. Email us at:</p>
   <p style="font-size:18px"><a href="mailto:${EMAIL}"><strong>${EMAIL}</strong></a></p>
   <h2>What to write to us about</h2>
   <ul>
