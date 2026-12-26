@@ -551,7 +551,7 @@ ${S.footer()}`;
 <header class="hero"><div class="hero-in">${S.crumbsHtml(crumbs)}<h1>Size Updates</h1><p class="lede" style="display:block">Every change to an exam size on ILoveExams, with the date. We check official notifications and fix sizes as soon as they change.</p></div></header>
 <main class="wrap">
   <section class="card"><h2>Recent updates</h2><ul class="check">${LOG.map(([d, t, links]) => `<li><strong>${fmtD(d)}</strong> — ${t} ${links.map(u => `<a href="${u}">View →</a>`).join(' ')}</li>`).join('')}</ul></section>
-  <section class="card"><h2>Found a size that has changed?</h2><p>Email <a href="mailto:teamzenrocket@gmail.com?subject=Size%20update">teamzenrocket@gmail.com</a> with the exam name and a link to the official notification — we update pages within a day or two.</p></section>
+  <section class="card"><h2>Found a size that has changed?</h2><p>Email <a href="mailto:gautamcoder@gmail.com?subject=Size%20update">gautamcoder@gmail.com</a> with the exam name and a link to the official notification — we update pages within a day or two.</p></section>
 </main>
 ${S.footer()}`;
   write('resizer/updates', html);
@@ -559,7 +559,7 @@ ${S.footer()}`;
 
 // ─── Contact page ────────────────────────────────────────────────────────────
 {
-  const EMAIL = 'teamzenrocket@gmail.com';
+  const EMAIL = 'gautamcoder@gmail.com';
   const canonical = `${SITE}/contact/`;
   const title = 'Contact ILoveExams';
   const desc = 'Contact Team ZenRocket, the makers of ILoveExams, to report an outdated exam size, suggest an exam or tool, or ask a question about our free photo and signature resizers.';
