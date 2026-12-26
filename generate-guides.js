@@ -464,12 +464,12 @@ for (const g of GUIDES) {
   const crumbs = [{ name: 'Home', url: `${SITE}/` }, { name: 'Exam Resizer', url: `${SITE}/resizer/` }, { name: 'Guides', url: `${SITE}/resizer/guides/` }, { name: g.title, url: canonical }];
   const article = { '@context': 'https://schema.org', '@type': 'Article', headline: g.h1, description: g.desc, url: canonical, mainEntityOfPage: canonical,
     datePublished: g.published || PUBLISHED, dateModified: S.ISO_DATE, inLanguage: 'en-IN', image: `${SITE}/og-image.png`,
-    author: { '@type': 'Organization', name: 'Team ZenRocket', url: `${SITE}/about/` }, publisher: { '@type': 'Organization', name: 'ILoveExams', url: `${SITE}/`, logo: { '@type': 'ImageObject', url: `${SITE}/apple-touch-icon.png` } } };
+    author: { '@type': 'Organization', name: 'ILoveExams Team', url: `${SITE}/about/` }, publisher: { '@type': 'Organization', name: 'ILoveExams', url: `${SITE}/`, logo: { '@type': 'ImageObject', url: `${SITE}/apple-touch-icon.png` } } };
   const html = `${S.head({ title: g.title.length > 60 ? g.title : `${g.title} | ILoveExams`, desc: g.desc, canonical, schema: [article, S.crumbsSchema(crumbs), ...(g.faqs.length ? [S.faqSchema(g.faqs)] : [])] })}
 <header class="hero"><div class="hero-in">
   ${S.crumbsHtml(crumbs)}
   <h1>${esc(g.h1)}</h1>
-  <p class="updated" style="margin-top:6px">By Team ZenRocket · ${g.minutes} min read · Published <time datetime="${g.published || PUBLISHED}">${new Date(g.published || PUBLISHED).toLocaleString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}</time></p>
+  <p class="updated" style="margin-top:6px">By the ILoveExams Team · ${g.minutes} min read · Published <time datetime="${g.published || PUBLISHED}">${new Date(g.published || PUBLISHED).toLocaleString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}</time></p>
 </div></header>
 <main class="wrap">
   <article class="card guide">${g.body}</article>
@@ -503,11 +503,11 @@ ${S.footer()}`;
   const desc = 'ILoveExams builds free, private tools that help Indian exam applicants resize photos and signatures to exact official requirements. Learn how we work and keep specs accurate.';
   const crumbs = [{ name: 'Home', url: `${SITE}/` }, { name: 'About', url: canonical }];
   const html = `${S.head({ title, desc, canonical, schema: [{ '@context': 'https://schema.org', '@type': 'AboutPage', url: canonical, name: title, description: desc, dateModified: S.ISO_DATE,
-    mainEntity: { '@type': 'Organization', name: 'ILoveExams', url: `${SITE}/`, logo: `${SITE}/apple-touch-icon.png`, parentOrganization: { '@type': 'Organization', name: 'Team ZenRocket' } } }, S.crumbsSchema(crumbs)] })}
+    mainEntity: { '@type': 'Organization', name: 'ILoveExams', url: `${SITE}/`, logo: `${SITE}/apple-touch-icon.png` } }, S.crumbsSchema(crumbs)] })}
 <header class="hero"><div class="hero-in">${S.crumbsHtml(crumbs)}<h1>About ILoveExams</h1><p class="lede" style="display:block">Free tools that get your exam application uploads right the first time.</p></div></header>
 <main class="wrap"><article class="card guide">
   <h2>Why we built this</h2>
-  <p>Every year, millions of candidates across India fill online forms for SSC, banking, railway, NTA, UPSC and State PSC exams. Each exam wants the photo and signature in its own pixel size and KB range, and the rules change between notifications. Cyber cafés charge for resizing, and many online tools upload your photo to unknown servers. ILoveExams exists to make this simple, free and private. It is created by <strong>Team ZenRocket</strong>, a company that makes many products.</p>
+  <p>Every year, millions of candidates across India fill online forms for SSC, banking, railway, NTA, UPSC and State PSC exams. Each exam wants the photo and signature in its own pixel size and KB range, and the rules change between notifications. Cyber cafés charge for resizing, and many online tools upload your photo to unknown servers. ILoveExams exists to make this simple, free and private.</p>
   <h2>What we offer</h2>
   <ul>
     <li><strong>Exam resizers for ${EXAMS.length}+ exams</strong> with the exact size preset — upload, crop, download.</li>
@@ -562,14 +562,13 @@ ${S.footer()}`;
   const EMAIL = 'gautamcoder@gmail.com';
   const canonical = `${SITE}/contact/`;
   const title = 'Contact ILoveExams';
-  const desc = 'Contact Team ZenRocket, the makers of ILoveExams, to report an outdated exam size, suggest an exam or tool, or ask a question about our free photo and signature resizers.';
+  const desc = 'Contact the ILoveExams team to report an outdated exam size, suggest an exam or tool, or ask a question about our free photo and signature resizers.';
   const crumbs = [{ name: 'Home', url: `${SITE}/` }, { name: 'Contact', url: canonical }];
   const html = `${S.head({ title, desc, canonical, schema: [{ '@context': 'https://schema.org', '@type': 'ContactPage', url: canonical, name: title, description: desc,
-    mainEntity: { '@type': 'Organization', name: 'ILoveExams', url: `${SITE}/`, email: EMAIL, parentOrganization: { '@type': 'Organization', name: 'Team ZenRocket' }, contactPoint: { '@type': 'ContactPoint', email: EMAIL, contactType: 'customer support', availableLanguage: ['English', 'Hindi'] } } }, S.crumbsSchema(crumbs)] })}
+    mainEntity: { '@type': 'Organization', name: 'ILoveExams', url: `${SITE}/`, email: EMAIL, contactPoint: { '@type': 'ContactPoint', email: EMAIL, contactType: 'customer support', availableLanguage: ['English', 'Hindi'] } } }, S.crumbsSchema(crumbs)] })}
 <header class="hero"><div class="hero-in">${S.crumbsHtml(crumbs)}<h1>Contact Us</h1><p class="lede" style="display:block">We read every message and usually reply within 2–3 working days.</p></div></header>
 <main class="wrap"><article class="card guide">
-  <h2>Team ZenRocket</h2>
-  <p>ILoveExams is one of the products created by Team ZenRocket. Email us at:</p>
+  <h2>Email</h2>
   <p style="font-size:18px"><a href="mailto:${EMAIL}"><strong>${EMAIL}</strong></a></p>
   <h2>What to write to us about</h2>
   <ul>

@@ -115,7 +115,7 @@ footer.foot a{color:rgba(255,255,255,.6);text-decoration:none}
 footer.foot nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin:10px 0}
 `;
 
-const ORG = { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'ILoveExams', url: `${SITE}/`, logo: `${SITE}/favicon.svg`, parentOrganization: { '@type': 'Organization', name: 'Team ZenRocket' } };
+const ORG = { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'ILoveExams', url: `${SITE}/`, logo: `${SITE}/favicon.svg` };
 
 /**
  * head({ title, desc, canonical, schema: [..], extraHead })
@@ -131,7 +131,7 @@ function head({ title, desc, canonical, schema = [], ogTitle, extraHead = '' }) 
   <meta name="description" content="${esc(desc)}">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <link rel="canonical" href="${canonical}">
-  <meta name="author" content="Team ZenRocket">
+  <meta name="author" content="ILoveExams">
   <meta name="theme-color" content="#0a0e1a">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ILoveExams">
