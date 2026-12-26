@@ -520,8 +520,8 @@ ${S.footer()}`;
   <h2>How we keep sizes accurate</h2>
   <p>Specifications are compiled from official notifications and information bulletins, and reviewed when a new notification is released. Every exam page shows when it was last reviewed. Sizes can change between exam cycles, so we always recommend cross-checking the latest official notification — and our tool lets you edit width, height and KB if a requirement changes before we update.</p>
   <p>Found an outdated size? Please <a href="/contact/">tell us</a> — corrections from candidates help everyone.</p>
-  <h2>Free, supported by ads and donations</h2>
-  <p>ILoveExams is free with no sign-up. We show a small number of ads and accept voluntary <a href="https://razorpay.me/@gautamkumarrajkumar" target="_blank" rel="noopener">donations</a> to cover running costs.</p>
+  <h2>Free, supported by ads</h2>
+  <p>ILoveExams is free with no sign-up. We show a small number of ads to cover running costs.</p>
 </article></main>
 ${S.footer()}`;
   write('about', html.replace('</style>', '.guide h2{font-size:20px;margin:22px 0 8px}.guide h2:first-child{margin-top:0}.guide p,.guide li{font-size:15.5px;line-height:1.7}</style>'));

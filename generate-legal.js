@@ -36,7 +36,6 @@ const NAV = `<nav class="hero-nav">
     ${NAV_LINKS}
     <div style="display:flex;align-items:center;gap:10px;flex-shrink:0">
       <span class="hidden sm:inline-flex" style="font-size:11px;color:#93c5fd;background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.2);padding:4px 10px;border-radius:999px;white-space:nowrap">● 100% Private</span>
-      <a href="https://razorpay.me/@gautamkumarrajkumar" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;color:#fff;background:linear-gradient(135deg,#ef4444,#dc2626);padding:6px 14px;border-radius:999px;text-decoration:none;white-space:nowrap">♥ Donate</a>
     </div>
   </div>
 </nav>`;
@@ -50,8 +49,7 @@ const FOOTER = `<footer style="background:#0a0e1a;color:rgba(255,255,255,.5);mar
     <a href="/" style="color:rgba(255,255,255,.5);text-decoration:none">Home</a> ·
     <a href="/resizer/" style="color:rgba(255,255,255,.5);text-decoration:none">Exam Resizer</a> ·
     <a href="/privacy/" style="color:rgba(255,255,255,.5);text-decoration:none">Privacy</a> ·
-    <a href="/terms/" style="color:rgba(255,255,255,.5);text-decoration:none">Terms</a> ·
-    <a href="https://razorpay.me/@gautamkumarrajkumar" target="_blank" rel="noopener" style="color:rgba(239,68,68,.6);text-decoration:none">♥ Donate</a>
+    <a href="/terms/" style="color:rgba(255,255,255,.5);text-decoration:none">Terms</a>
   </p>
 </footer>`;
 
@@ -132,7 +130,7 @@ const privacy = page({
 <p>You can manage or opt out of personalised advertising through <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a> and <a href="https://www.aboutads.info" target="_blank" rel="noopener">www.aboutads.info</a>.</p>
 
 <h2>4. Third-party links</h2>
-<p>The site may link to external pages (for example exam authority websites or a donation page). We are not responsible for the privacy practices of those external sites.</p>
+<p>The site may link to external pages (for example exam authority websites). We are not responsible for the privacy practices of those external sites.</p>
 
 <h2>5. Children's privacy</h2>
 <p>The site is a general-purpose utility and is not directed at children under 13. We do not knowingly collect personal information from children.</p>
@@ -141,7 +139,7 @@ const privacy = page({
 <p>We may update this policy from time to time. The "Last updated" date above reflects the latest revision.</p>
 
 <h2>7. Contact</h2>
-<p>For any privacy questions, you can reach us via the donation/contact links on the site.</p>
+<p>For any privacy questions, you can reach us via our <a href="/contact/">contact page</a>.</p>
 `
 });
 

@@ -159,7 +159,6 @@ function head({ title, desc, canonical, schema = [], ogTitle, extraHead = '' }) 
   <div class="nav-in">
     <a href="/" class="logo" aria-label="ILoveExams home"><span class="logo-t">I</span>${SVG_HEART}<span class="logo-t">Exams</span><span class="logo-in">.in</span></a>
     ${navHtml(false)}
-    <a class="donate" href="https://razorpay.me/@gautamkumarrajkumar" target="_blank" rel="noopener">♥ Donate</a>
   </div>
 </nav>`;
 }

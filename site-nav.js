@@ -118,7 +118,6 @@ function navHtml(light) {
 const HEADER = `<header class="ilx-hdr"><div class="ilx-hdr-in">
     <a href="/" class="ilx-logo" aria-label="ILoveExams home">I${HEART}Exams<small>.in</small></a>
     ${navHtml(false)}
-    <a class="ilx-donate" href="https://razorpay.me/@gautamkumarrajkumar" target="_blank" rel="noopener">♥ Donate</a>
   </div></header>`;
 
 const FOOTER = `<footer class="ilx-foot"><div class="ilx-foot-in">
@@ -145,7 +144,7 @@ const FOOTER = `<footer class="ilx-foot"><div class="ilx-foot-in">
       <li><a href="/age-calculator/">Age calculator</a></li><li><a href="/typing-test/">Typing test</a></li>
       <li><a href="/resizer/guides/">Guides</a> · <a href="/resizer/updates/">Size updates</a></li><li><a href="/embed/">Add our tool to your site</a></li><li><a href="/about/">About</a> · <a href="/contact/">Contact</a></li></ul></div>
   </div>
-  <div class="ilx-foot-bottom"><span>© ${new Date().getFullYear()} ILoveExams.in · Created by <strong style="color:#fff">Team ZenRocket</strong> · Not affiliated with any exam body</span><span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="https://razorpay.me/@gautamkumarrajkumar" target="_blank" rel="noopener">♥ Donate</a></span></div>
+  <div class="ilx-foot-bottom"><span>© ${new Date().getFullYear()} ILoveExams.in · Created by <strong style="color:#fff">Team ZenRocket</strong> · Not affiliated with any exam body</span><span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></span></div>
 </div></footer>`;
 
 /**

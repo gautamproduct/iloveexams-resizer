@@ -364,7 +364,6 @@ function page(exam) {
       <a href="/" style="color:rgba(255,255,255,.75);text-decoration:none">All Tools</a>
     </div>
     <div style="display:flex;align-items:center;gap:10px;flex-shrink:0">
-      <a href="https://razorpay.me/@gautamkumarrajkumar" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;color:#fff;background:linear-gradient(135deg,#ef4444,#dc2626);padding:6px 14px;border-radius:999px;text-decoration:none;white-space:nowrap">♥ Donate</a>
     </div>
   </div>
 </nav>
