@@ -60,7 +60,6 @@ function page(p) {
   ${S.adSlot()}
   ${p.steps ? `<section class="card"><h2>How to ${esc(p.howto || p.h1.replace(/ Online.*$/, '').toLowerCase())}</h2><ol style="margin:0;padding-left:20px">${p.steps.map(s => `<li>${s}</li>`).join('')}</ol></section>` : ''}
   ${p.faqs && p.faqs.length ? `<section style="margin:0 0 20px"><h2 style="font-size:19px;font-weight:800;margin:8px 0 12px">FAQs</h2>${S.faqHtml(p.faqs)}</section>` : ''}
-  ${p.kind === 'pdf' || p.slug === 'pdf-tools' ? `<section class="card"><h2>Printing coaching notes with a black background?</h2><p>Dark-theme PDF notes waste a lot of printer ink. Our sister site <a href="https://padhlebeta.live/tools/dark-to-light/">Padhle Beta's dark-to-light PDF converter</a> turns black-background coaching notes into clean white A4 pages, saving up to 60% ink. It's free, with no sign-up, and your file stays in your browser.</p></section>` : ''}
   ${p.related && p.related.length ? `<section class="card"><h2>Related tools</h2><ul class="links">${p.related.map(r => `<li><a href="${r[0]}">${esc(r[1])}</a></li>`).join('')}</ul></section>` : ''}
   ${p.note ? `<p class="note">${p.note}</p>` : ''}
 </main>

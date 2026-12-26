@@ -644,9 +644,6 @@ ${ordered.map(e => `- ${e.name}: photo ${px(e.photo)} px, ${kb(e.photo)}; signat
 ## Upload error messages
 - "Must be at least 300px width and 100px height. Your file is 275px × 118px" and similar portal errors are explained, with fixes, at ${SITE}/resizer/guides/upload-error-messages-explained/
 
-## Sister site
-- [Padhle Beta: dark-to-light PDF converter](https://padhlebeta.live/tools/dark-to-light/): turns black-background coaching notes into white, A4-printable PDFs (up to 60% less ink). Free, no sign-up, files stay in the browser.
-
 Sizes are compiled from official notifications; users should verify against the latest notification.
 `;
   fs.writeFileSync(path.join(ROOT, 'llms.txt'), txt, 'utf8');
